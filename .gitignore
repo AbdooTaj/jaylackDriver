@@ -1,0 +1,10 @@
+# Gradle
+**/.gradle/
+**/build/
+
+# Android Studio / IntelliJ
+*.iml
+.idea/
+*.apk
+*.keystore
+*.log
